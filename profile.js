@@ -22,7 +22,7 @@ window.PROFILE = {
     "History (of China and Europe)",
     "Astronomy and science fiction"
   ],
-  lastUpdated: "auto", // "auto": latest GitHub commit date; "": hide; or enter a date manually.
+  lastUpdated: "", // "auto": latest GitHub commit date; "": hide; or enter a date manually.
 
   publications: [
     {
