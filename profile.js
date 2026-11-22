@@ -100,7 +100,7 @@ window.PROFILE = {
     {
       authors: "(with G. Wang)",
       title: "Conformal invariants for the zero mode equation",
-      venue: "To appear in Calculus of Variations and Partial Differential Equations", // Journal, volume, pages, year, or "Preprint".
+      venue: "Calculus of Variations and Partial Differential Equations, to appear", // Journal, volume, pages, year, or "Preprint".
       links: [
         { label: "arXiv", url: "arXiv:2512.17854" },
         { label: "journal", url: "" }
