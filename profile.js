@@ -18,8 +18,8 @@ window.PROFILE = {
   cv: "", // Example: "assets/cv.pdf" after adding your actual PDF.
   escherImage: "", // After uploading your image, enter its path, e.g. "assets/Escher.jpg".
     personalInterests: [
-    "Metaphysics (especially free will and causality)",
-    "History (of China and Europe)",
+    "Metaphysics",
+    "History",
     "Astronomy and science fiction"
   ],
   lastUpdated: "", // "auto": latest GitHub commit date; "": hide; or enter a date manually.
